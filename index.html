@@ -1,0 +1,267 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>哈尔滨图论与组合研讨会</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Microsoft YaHei",sans-serif;
+    background:linear-gradient(135deg,#eef4ff,#f9fbff);
+    color:#333;
+    padding:40px 20px;
+}
+
+.wrapper{
+    max-width:1100px;
+    margin:auto;
+}
+
+.hero{
+    background:linear-gradient(120deg,#163b75,#2d5db3);
+    color:white;
+    padding:70px 60px;
+    border-radius:28px;
+    box-shadow:0 12px 35px rgba(0,0,0,0.12);
+    position:relative;
+    overflow:hidden;
+}
+
+.hero::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:rgba(255,255,255,0.08);
+    border-radius:50%;
+    right:-80px;
+    top:-80px;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:20px;
+    position:relative;
+    z-index:2;
+}
+
+.hero p{
+    font-size:18px;
+    line-height:2;
+    position:relative;
+    z-index:2;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:28px;
+    margin-top:35px;
+}
+
+.card{
+    background:white;
+    border-radius:24px;
+    padding:32px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.06);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    color:#1d458c;
+    margin-bottom:18px;
+    font-size:24px;
+    border-bottom:2px solid #edf2ff;
+    padding-bottom:10px;
+}
+
+.card ul{
+    list-style:none;
+    line-height:2.2;
+}
+
+.card li{
+    padding:6px 0;
+    border-bottom:1px dashed #e5e5e5;
+}
+
+.full{
+    grid-column:1 / -1;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:18px;
+    margin-top:20px;
+}
+
+.contact-item{
+    background:#f6f9ff;
+    border-left:5px solid #2d5db3;
+    padding:18px;
+    border-radius:16px;
+}
+
+.contact-item strong{
+    display:block;
+    color:#1d458c;
+    margin-bottom:8px;
+    font-size:18px;
+}
+
+.contact-item span{
+    display:block;
+    line-height:1.9;
+    color:#555;
+}
+
+.download{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.download a{
+    display:inline-block;
+    padding:16px 36px;
+    background:linear-gradient(120deg,#1d458c,#376bd1);
+    color:white;
+    text-decoration:none;
+    border-radius:14px;
+    font-size:18px;
+    box-shadow:0 8px 18px rgba(29,69,140,0.25);
+    transition:0.3s;
+}
+
+.download a:hover{
+    transform:translateY(-3px);
+}
+
+.footer{
+    text-align:center;
+    margin-top:40px;
+    color:#666;
+    font-size:15px;
+}
+
+@media(max-width:850px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero{
+        padding:50px 35px;
+    }
+
+    .hero h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <section class="hero">
+        <h1>哈尔滨图论与组合研讨会</h1>
+        <p>
+            中国运筹学会图论组合分会与哈尔滨工程大学联合主办<br>
+            2026 年 7 月 3 日—5 日 · 中国 · 哈尔滨
+        </p>
+    </section>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>会议简介</h2>
+            <p style="line-height:2;">
+                本次研讨会旨在交流图论、组合及其相关应用领域的国际前沿热点与最新研究成果，
+                推动不同研究方向之间的交叉融合与合作发展，
+                为国内外专家学者提供高水平的学术交流平台。
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>会议安排</h2>
+            <ul>
+                <li><strong>会议报到：</strong>2026 年 7 月 3 日</li>
+                <li><strong>会议时间：</strong>2026 年 7 月 4 日—5 日</li>
+                <li><strong>会议地点：</strong>哈尔滨友谊宫酒店</li>
+                <li><strong>酒店地址：</strong>哈尔滨市道里区友谊路263号</li>
+                <li><strong>会议费用：</strong>不收取会务费，食宿统一安排，费用自理</li>
+                <li><strong>回执截止：</strong>2026 年 6 月 1 日</li>
+            </ul>
+        </div>
+
+        <div class="card full">
+            <h2>会议联系人</h2>
+
+            <div class="contact-grid">
+
+                <div class="contact-item">
+                    <strong>周 江</strong>
+                    <span>电话：18245159920</span>
+                    <span>邮箱：zhoujiang@hrbeu.edu.cn</span>
+                </div>
+
+                <div class="contact-item">
+                    <strong>孙丽珠</strong>
+                    <span>电话：15945993589</span>
+                    <span>邮箱：lizhusun@hrbeu.edu.cn</span>
+                </div>
+
+                <div class="contact-item">
+                    <strong>王 烨</strong>
+                    <span>电话：13501730607</span>
+                    <span>邮箱：ywang@hrbeu.edu.cn</span>
+                </div>
+
+                <div class="contact-item">
+                    <strong>陈利祥</strong>
+                    <span>电话：18045175821</span>
+                    <span>邮箱：chenlixiang@hrbeu.edu.cn</span>
+                </div>
+
+                <div class="contact-item">
+                    <strong>卜长江</strong>
+                    <span>电话：15904612166</span>
+                    <span>邮箱：buchangjiang@hrbeu.edu.cn</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="card full">
+            <h2>会议回执附件</h2>
+
+            <div class="download">
+                <a href="./哈尔滨图论与组合研讨会回执.docx" download>
+                    下载会议回执附件
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        哈尔滨图论与组合研讨会组委会 · 2026
+    </div>
+
+</div>
+
+</body>
+</html>
